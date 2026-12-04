@@ -1,5 +1,7 @@
 # spotless-member-order
 
+![Java member ordering for Spotless](assets/banner.png)
+
 [![CI](https://github.com/yagipass/spotless-member-order/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/yagipass/spotless-member-order/actions/workflows/build.yml?query=branch%3Amain)
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.yagipass/spotless-member-order)](https://central.sonatype.com/artifact/io.github.yagipass/spotless-member-order)
 [![License](https://img.shields.io/github/license/yagipass/spotless-member-order)](LICENSE)
