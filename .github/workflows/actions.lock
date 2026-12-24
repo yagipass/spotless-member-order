@@ -6,15 +6,15 @@ workflows:
     '.github/workflows/build.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
-        - 'cachix/install-nix-action@v32.1.0'
-        - 'gradle/actions@v6.4.1'
+        - 'cachix/install-nix-action@v32.1.1'
+        - 'gradle/actions@v6.5.0'
         - 'nix-community/cache-nix-action@v7.0.2'
     '.github/workflows/labeler.yml':
         - 'actions/labeler@v7.0.0'
     '.github/workflows/release.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
-        - 'gradle/actions@v6.4.1'
+        - 'gradle/actions@v6.5.0'
         - 'songmu/tagpr@v1.22.0'
 dependencies:
     'actions/checkout@v7.0.1':
@@ -32,14 +32,14 @@ dependencies:
         commit: 'sha1-d1374f8ac74474200d16ef8ecee22c7ae7a51880'
         owner_id: 44036562
         repo_id: 196057608
-    'cachix/install-nix-action@v32.1.0':
-        ref: 'v32.1.0'
-        commit: 'sha1-382a9ed9481c7c1f94f68b72ef105b3417c73877'
+    'cachix/install-nix-action@v32.1.1':
+        ref: 'v32.1.1'
+        commit: 'sha1-f0447bf06aa65bf41cbcb8dc59be1676534b620c'
         owner_id: 36824654
         repo_id: 212301524
-    'gradle/actions@v6.4.1':
-        ref: 'v6.4.1'
-        commit: 'sha1-8da46b539cd8fe6ab27ca75128919a18d757604c'
+    'gradle/actions@v6.5.0':
+        ref: 'v6.5.0'
+        commit: 'sha1-e8fca55a592a1b6a1217db26eec54c8faaf5aceb'
         owner_id: 124156
         repo_id: 743626948
     'nix-community/cache-nix-action@v7.0.2':
